@@ -5,8 +5,8 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · aadipatodia</sub></p>
 <h1>Aadi Patodia</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
+<h2>Aspiring Cybersecurity Engineer</h2>
+<h2>Agentic AI</h2>
 <p><strong>● Building and sharing work in public</strong></p>
 
 <p><a href="https://github.com/aadipatodia">GitHub</a></p>
