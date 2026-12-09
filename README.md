@@ -22,8 +22,8 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · JavaScript · Python</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>18 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Cybersecurity engineer · Jupyter Notebook · Agentic AI & RAG · Python</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>18 repositories </p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>59 contributions · 25 active days</p></td>
 </tr>
 </table>
@@ -61,7 +61,7 @@
 <td width="42%" valign="top">
 <h3><a href="https://github.com/aadipatodia/Scheduler">Scheduler</a></h3>
 <p>A selected public project.</p>
-<p><sub>Python · ⭐ 0 · 🍴 0</sub></p>
+<p><sub>Python · ⭐ · 🍴 0</sub></p>
 <p><a href="https://github.com/aadipatodia/Scheduler">Read the repository →</a></p>
 </td>
 </tr>
